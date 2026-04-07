@@ -1,0 +1,21 @@
+2026/03/27 12:10:16 Database connection successfully opened
+[GIN-debug] [WARNING] Creating an Engine instance with the Logger and Recovery middleware already attached.
+
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health                   --> main.main.func2 (4 handlers)
+[GIN-debug] POST   /mock/stripe              --> zencor/handlers.MockStripeWebhook (4 handlers)
+[GIN-debug] POST   /mock/razorpay            --> zencor/handlers.MockRazorpayWebhook (4 handlers)
+[GIN-debug] POST   /webhook/ingest/:gateway  --> zencor/handlers.IngestWebhook (4 handlers)
+[GIN-debug] POST   /api/workflows            --> zencor/handlers.SaveWorkflow (4 handlers)
+[GIN-debug] GET    /api/workflows            --> zencor/handlers.GetWorkflows (4 handlers)
+[GIN-debug] GET    /api/transactions         --> zencor/handlers.GetTransactions (4 handlers)
+[GIN-debug] GET    /api/analytics/summary    --> zencor/handlers.GetFinancialSummary (4 handlers)
+[GIN-debug] POST   /v1/event                 --> zencor/handlers.ProcessEvent (4 handlers)
+[GIN-debug] GET    /api/stream               --> zencor/handlers.StreamEvents (4 handlers)
+[GIN-debug] POST   /v1/catalog               --> zencor/handlers.UpsertCatalogProduct (4 handlers)
+[GIN-debug] GET    /v1/catalog               --> zencor/handlers.GetCatalogProducts (4 handlers)
+2026/03/27 12:10:16 Server is running on port 8080
+signal: killed
